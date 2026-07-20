@@ -10,7 +10,11 @@ package {
 java_library {
     name: "auto_factory_annotations",
     host_supported: true,
+    sdk_version: "core_current",
     srcs: ["src/main/**/com/google/auto/factory/*.java"],
+    static_libs: [
+        "jsr330",
+    ],
     visibility: ["//visibility:public"],
 }
 
